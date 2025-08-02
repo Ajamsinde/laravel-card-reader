@@ -13,8 +13,6 @@ class CardController extends Controller
 {
     
 
-    
-
 public function save(Request $request)
 {
     // تحقق أولاً
